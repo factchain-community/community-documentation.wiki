@@ -33,9 +33,9 @@ Want to make an existing tool better with FactChain? Here are some plugins to he
 
 Developed by FactChain
 
-ELGG
+* ELGG
 
-WordPress
+* WordPress
 
 
 Implemented your own library or an example you'd like to share? Send a link to your code and we'll be happy to add it to the list!
