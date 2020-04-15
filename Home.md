@@ -3,7 +3,7 @@
 ## Introduction
 
 ## Getting Started
-
+[Getting Started Guide](https://github.com/factchain-community/community-documentation/wiki/Getting Started)
 
 ## Clone sample code
 ### Coming Soon
