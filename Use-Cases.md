@@ -1,5 +1,5 @@
 ## Digitally Sign a simple blog post.
-### Coming Soon
+[Simple Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Simple-Transaction-Guide)
 
 ## Have multiple people digitally sign a PDF document.
-### Coming Soon
+[Mult-party Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Multi-Party-Transaction-Guide)
