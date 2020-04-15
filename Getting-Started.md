@@ -8,5 +8,5 @@
 
 ## Get the BlockChain Receipt
 
-## Create a mult-signer envelope
+## Next Steps
 [Mult-party Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Multi-Party-Transaction-Guide)
