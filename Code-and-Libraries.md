@@ -8,23 +8,32 @@ TBD
 Find some of the many community-supported libraries available for FactChain listed below.
 
 Angular
-* 
+* Coming soon
+
 C#
 *
+
 ColdFusion
 *
+
 Elixir
 *
+
 JavaScript
 *
+
 Perl
 *
+
 PHP
 *
+
 React Native
 *
+
 Ruby
 *
+
 Other
 *
 
