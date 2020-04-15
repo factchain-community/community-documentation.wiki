@@ -42,7 +42,7 @@ Want to make an existing tool better with FactChain? Here are some plugins to he
 
 Developed by FactChain
 
-* ELGG
+* ELGG (Coming Soon)
 
 * WordPress
 
