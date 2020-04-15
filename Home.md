@@ -1,21 +1,13 @@
 # Welcome to the community-documentation wiki!
 
 ## Introduction
-Whether you’re a startup or a global enterprise, learn how to integrate with FactChain to enable two-factor digital signatures and secure your online transactions.
+Whether you’re a startup or a global enterprise, learn how to integrate with FactChain to enable two-factor digital signatures and secure your online transactions. It's free.
 
 ## Start with your use case
-### Sign a simple text post on your blog.
-
-### Have multiple people sign a digital document.
-
+### [Use Cases](https://github.com/factchain-community/community-documentation/wiki/Use-Cases)
 
 ## Clone sample code
-### Basic Angular/NodeJS application
-Coming Soon
-### ELGG Social Network Extension
-Coming Soon
-### WordPress Content Managment Extension
-Coming Soon
+### [Sample Code and Libraries](https://github.com/factchain-community/community-documentation/wiki/Code-and-Libraries)
 
 ## Getting Started with the API
 [Getting Started Guide](https://github.com/factchain-community/community-documentation/wiki/Getting-Started)
