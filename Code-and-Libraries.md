@@ -32,8 +32,11 @@ Other
 Want to make an existing tool better with FactChain? Here are some plugins to help you get started without any programming needed.
 
 Developed by FactChain
+
 ELGG
+
 WordPress
+
 
 Implemented your own library or an example you'd like to share? Send a link to your code and we'll be happy to add it to the list!
 
