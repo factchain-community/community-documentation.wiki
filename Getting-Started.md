@@ -7,11 +7,11 @@ Once you are setup, you need to register your Application that will be using the
 
 [[images/Registering_An_App.png]]
 
-Once your Application is registered, it has been given an Application ID, and we generated a Secret Key. Think of these two things as a username and password. You do not want your Secret Key public. You do not want to keep this information in a client library. This information is best stored in a database, and/or on a server for security.
+Once your Application is registered, it has been given an Application ID, and we generated a Secret Key. _**Think of these two things as a username and password. You do not want your Secret Key public. You do not want to keep this information in a client library. This information is best stored in a database, and/or on a server for security.**_
 
 [[images/Getting_Your_API_Creds.png]]
 
-Now you're all set to start creating FactChain Envelopes and Sending notifications to User's FactChain Pens to digitally sign those envelopes.
+Now you're all set to start creating FactChain Envelopes and Sending notifications to User's FactChain Pens to digitally sign those Envelopes.
 
 ## Create a simple envelope
 
