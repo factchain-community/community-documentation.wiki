@@ -20,7 +20,7 @@ Record your Application ID and Secret Key. Now you're all set to start creating 
 [Notify A User To Sign](https://github.com/factchain-community/community-documentation/wiki/Notify-User-Signature)
 
 ## Validate the Envelope
-[What's in the BlockChain Transaction](https://github.com/factchain-community/community-documentation/wiki/Notify-User-Signature)
+[Validate A Transaction](https://github.com/factchain-community/community-documentation/wiki/Validate-A-Transaction)
 
 ## Next Steps
 [Mult-party Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Multi-Party-Transaction-Guide)
