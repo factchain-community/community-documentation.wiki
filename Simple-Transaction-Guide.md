@@ -44,5 +44,5 @@ This can be used to store any optional metadata about this transaction on the Bl
 This field stores the identifier for the user that will be notified to sign on their FactChain Pen. In this simple example, it should be you. (same as owner)
 
 ### More configurability
-* We have put another guide together with a more in-depth example using some of the configurations to show multiple signers digitally signing a PDF. 
+* We have put another guide together with a more in-depth example using some of the configurations to show multiple signers digitally signing a PDF. [https://github.com/factchain-community/community-documentation/wiki/Multi-Party-Transaction-Guide](https://github.com/factchain-community/community-documentation/wiki/Multi-Party-Transaction-Guide)
 * You can find more information on this API endpoint [here](https://app.swaggerhub.com/apis/MikeFC/factchain-rest_api/1.0#/Envelope%20Management/createSimpleEnvelopeUsingPOST)
