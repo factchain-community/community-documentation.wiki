@@ -13,6 +13,8 @@ Once your Application is registered, it has been given an **Application ID**, an
 
 Record your Application ID and Secret Key. Now you're all set to start creating FactChain Envelopes and Sending notifications to User's FactChain Pens to digitally sign those Envelopes.
 
+Last but not least, you'll need your own authId to test Pen signatures with your own Pen. The easiest way to get your own AuthId, is from one of our FactChain Demo sites. [https://app.genusign.com/profile](https://app.genusign.com/profile) or [https://trustedsocialnetwork.com/profile/<YourUsername>](https://trustedsocialnetwork.com/profile/)
+
 ## Create a Simple Envelope
 [Simple Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Simple-Transaction-Guide)
 
