@@ -19,8 +19,8 @@ The FactChain API has a lot of configurations for what can go into a FactChain E
     }'
 
 ### Authorization
-For the Authorization, FactChain uses Basic Authorization. In the request Headers, you need an Authorization header of a Base64 encoded string representing your username and password values, appended to the text "Basic " as follows:
+For the Authorization, FactChain uses Basic Authorization. In the request Headers, you need an Authorization header of a Base64 encoded string representing your username(applicationId) and password(secretKey) values, appended to the text "Basic " as follows:
 
-`Basic <Base64 encoded username and password>`
+`Basic <Base64 encoded applicationId and secretKey>`
 
 https://learning.postman.com/docs/postman/sending-api-requests/authorization/#basic-auth
