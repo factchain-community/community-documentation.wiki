@@ -3,6 +3,8 @@ One of the main byproducts of a FactChain Signed Envelope, is that FactChain wri
 
 They can trust the information, because it cryptographically verifies [even outside of FactChain]. 
 
+"Identity Validation" means ensuring that "identity" data represents real data, for example ensuring that a Social Security Number has been issued by the Social Security Administration is not associated with a deceased individual. In our case, you can validate that FactChain issued the correct authId, that authId digitally signed, and that the content in question was digitally signed with a FactChain Pen. 
+
 If you already [created a simple envelope](https://github.com/factchain-community/community-documentation/wiki/Simple-Transaction-Guide), then you should have been returns the following information:
 
     {
