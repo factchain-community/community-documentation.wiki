@@ -1,4 +1,4 @@
-## Digitally Sign a simple blog post.
+## Digitally Sign and Verify a simple blog post.
 [Simple Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Simple-Transaction-Guide)
 
 ## Have multiple people digitally sign a PDF document.
