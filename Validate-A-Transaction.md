@@ -86,7 +86,7 @@ With the response of
 Or extra validation that the Fingerprint of the content in question, Author in question, and the Envelope on record... all validate.
 
     curl --location --request GET 
-   'https://api.factchain.com/api/envelopes/validate/auth0|5e8b3f7f7d9c710ca6f0bc86/<sha 256 hash of my example post>/611' \
+        'https://api.factchain.com/api/envelopes/validate/auth0|5e8b3f7f7d9c710ca6f0bc86/<sha 256 hash of my example post>/611' \
         --header 'Content-Type: application/json' \
         --header 'Authorization: Basic <insert base64 encoded credentials>' \
         --data-raw ''
