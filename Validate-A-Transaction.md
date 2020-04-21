@@ -15,10 +15,41 @@ If you already [created a simple envelope](https://github.com/factchain-communit
         }
     }
 
+### Inspect an Envelope
 If you have access, you can inspect the envelope.
 
     curl --location --request GET 'https://api.factchain.com/api/envelopes/611' \
     --header 'Content-Type: application/json' \
-    --header 'Authorization: Basic REJxRU0yVk5VVTNDMjJOa0tDQXZxN1pJaDhVemlpZnE6eFRTNi04cEJFZXlNcWpuVDJpNGd1aVBYRm1oUW5uOTJ6elRqc1BnUGF2YURPWmx5UG9EbDRGNHZORHY1UGtPaw==' \
+    --header 'Authorization: Basic <insert base64 encoded credentials>' \
     --data-raw ''
+
+The response will contain things, for example, like the blockChain transaction Id if you wanted to link to the public record. 
+
+    {
+        "id": 611,
+        "createdAt": 1587404433000,
+        "name": null,
+        "description": null,
+        "ownerAuthId": "<ownersAuthId>",
+        "clientData": null,
+        "blockchainClientData": null,
+        "writeWhenComplete": true,
+        "locked": true,
+        "blockchainId": "0xc5e4eea5e6e621bc44585147cbcf79f7ec4c3d09",
+        "blockchainNetwork": {
+            "id": 1,
+            "blockchain": "ethereum",
+            "network": "ropsten",
+            "identifier": "ropsten",
+            "writeUsers": false,
+            "testNetwork": true
+        },
+        "contents": null,
+        "gasUsed": 888179,
+        "gasPrice": 20000000000
+    }
+
+### Validate an Envelope
+Since most individuals either don't have the technical means, nor the desire to do their own 3rd party cryptographic validation, FactChain supplies two mechanisms for validation. 
+
 
