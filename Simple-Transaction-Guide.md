@@ -1,6 +1,6 @@
 ## Create a quick and simple Transaction
 
-The FactChain API has a lot of configurations for what can go into a FactChain Envelope and various implementations of how to sign it. For convenience there is an /api/envelopes/simple you can POST to with the following Curl command. (I will break it down below the code)
+The FactChain API has a lot of configurations for what can go into a FactChain Envelope and various implementations of how to sign it. For convenience there is an /api/envelopes/simple you can POST to with the following Curl command. (I will break down some of the important parameters below the code.)
 
     curl --location --request POST 'https://api.factchain.com/api/envelopes/simple' \
     --header 'Content-Type: application/json' \
