@@ -19,9 +19,6 @@ Last but not least, you'll need your own authId to test Pen signatures with your
 ## Create a Simple Envelope
 [Simple Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Simple-Transaction-Guide)
 
-## Trigger a Pen signature
-[Notify A User To Sign](https://github.com/factchain-community/community-documentation/wiki/Notify-User-Signature)
-
 ## Validate the Envelope
 [Validate A Transaction](https://github.com/factchain-community/community-documentation/wiki/Validate-A-Transaction)
 
