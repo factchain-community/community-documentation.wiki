@@ -30,7 +30,7 @@ The response will contain things, for example, like the blockChain transaction I
         "createdAt": 1587404433000,
         "name": null,
         "description": null,
-        "ownerAuthId": "<ownersAuthId>",
+        "ownerAuthId": "auth0|5e8b3f7f7d9c710ca6f0bc86",
         "clientData": null,
         "blockchainClientData": null,
         "writeWhenComplete": true,
@@ -52,4 +52,52 @@ The response will contain things, for example, like the blockChain transaction I
 ### Validate an Envelope
 Since most individuals either don't have the technical means, nor the desire to do their own 3rd party cryptographic validation, FactChain supplies two mechanisms for validation. 
 
+Using just the Envelope Id (FactChain will check all fingerprints and authIds associated and validate each of them against what is on the BlockChain)
 
+    curl --location --request GET 'https://api.factchain.com/api/envelopes/validate/611' \
+    --header 'Content-Type: application/json' \
+    --header 'Authorization: Basic <insert base64 encoded credentials>' \
+    --data-raw ''
+
+With the response of
+
+    {
+        "errorCode": 0,
+        "errorMessage": null,
+        "envelopeId": 611,
+        "blockchainAddress": "0xc5e4eea5e6e621bc44585147cbcf79f7ec4c3d09",
+        "clientData": "<stringified json stored on the blockchain permanently>",
+        "contents": [
+            {
+                "contentId": 568,
+                "fingerprint": "<sha 256 hash of my example post>",
+                "clientData": null,
+                "signatures": [
+                    {
+                        "signedContentId": 550,
+                        "authId": "auth0|5e8b3f7f7d9c710ca6f0bc86",
+                        "signatureVerified": true
+                    }
+                ]
+            }
+        ]
+    }
+
+Or extra validation that the Fingerprint of the content in question, Author in question, and the Envelope on record... all validate.
+
+    curl --location --request GET 
+   'https://api.factchain.com/api/envelopes/validate/auth0|5e8b3f7f7d9c710ca6f0bc86/<sha 256 hash of my example post>/611' \
+    --header 'Content-Type: application/json' \
+    --header 'Authorization: Basic <insert base64 encoded credentials>' \
+    --data-raw ''
+
+The response will look like
+
+    {
+        "errorCode": 0,
+        "errorMessage": null,
+        "envelopeId": 611,
+        "blockchainAddress": "0xc5e4eea5e6e621bc44585147cbcf79f7ec4c3d09",
+        "clientData": "<stringified json stored on the blockchain permanently>",
+        "signatureVerified": true
+    }
