@@ -8,7 +8,7 @@ TBD
 Find some of the many community-supported libraries available for FactChain listed below.
 
 Angular
-* Coming soon
+* (Coming soon)
 
 C#
 *
@@ -20,7 +20,7 @@ Elixir
 *
 
 JavaScript
-*
+* ExpressJS (Coming Soon)
 
 Perl
 *
@@ -44,7 +44,7 @@ Developed by FactChain
 
 * ELGG (Coming Soon)
 
-* WordPress
+* WordPress (Coming Soon)
 
 
 Implemented your own library or an example you'd like to share? Send a link to your code and we'll be happy to add it to the list!
