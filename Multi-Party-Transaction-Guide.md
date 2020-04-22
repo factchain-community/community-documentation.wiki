@@ -291,3 +291,7 @@ For example, using Etherscan you can see the data by going to [https://ropsten.e
 
 [[images/etherscan_event_text_example.png]]
 
+### 6. Validate our copy of the final PDF
+So your software sent Troy and yourself a copy of the final PDF for your records. Let's assume it's been some time, and you want to not only make sure you have the correct PDF in your possession. 
+
+(TODO: insert steps to validate a PDF)
