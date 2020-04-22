@@ -1,5 +1,5 @@
 ## Multi-party Transaction Guide
-If you followed our [Simple Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Simple-Transaction-Guide), you went through an easy example of setting up a FactChain Envelope, Two-factor digitally signing it, and using FactChain to help validate it's data against the BlockChain receipt.
+If you followed our [Simple Transaction Guide](https://github.com/factchain-community/community-documentation/wiki/Simple-Transaction-Guide), you went through an easy example of setting up a FactChain Envelope, Two-factor digitally signing it, and using FactChain to help validate your copy of it's data against the BlockChain receipt.
 
 There are likely cases where that use case is too rigid. Take, for example, you have a NDA agreement on a PDF, and you want to have a shared record [digitally] signed between both parties.  
 
