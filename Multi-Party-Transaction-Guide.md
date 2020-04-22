@@ -267,6 +267,7 @@ Writing to the BlockChain is not immediate, but FactChain takes care of this for
 Check back shortly with `GET /api/envelopes/615` to notice the following updates:
 
     ...
+    "contents" : null,
     "locked": true,
     "blockchainId": "0x9bd30edd16b5c729feb416d6753f1edc4b4bef3f",
     "blockchainNetwork": {
@@ -281,7 +282,7 @@ Check back shortly with `GET /api/envelopes/615` to notice the following updates
     "gasPrice": 20000000000
     ...
 
-These fields will inform you on which BlockChain and transaction the information was written to.
+These fields will inform you on which BlockChain and transaction the information was written to. (You'll also notice FactChain no longer stores the contents.)
 
 In this case, you can see what was written to the ledger by heading to [https://ropsten.etherscan.io/address/0x9bd30edd16b5c729feb416d6753f1edc4b4bef3f](https://ropsten.etherscan.io/address/0x9bd30edd16b5c729feb416d6753f1edc4b4bef3f)
 
