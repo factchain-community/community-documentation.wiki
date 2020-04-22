@@ -287,7 +287,7 @@ In this case, you can see what was written to the ledger by heading to [https://
 
 **Important Note**: 0x9bd30edd16b5c729feb416d6753f1edc4b4bef3f was the transaction that created the Contract 0x399bb8e811aff081dbb1185208c4797e64db6a3e364aa0494897721aceeebbf9. The Contract holds the important Envelope information.
 
-For example, using Etherscan you can see the data by going to (https://ropsten.etherscan.io/tx/0x399bb8e811aff081dbb1185208c4797e64db6a3e364aa0494897721aceeebbf9#eventlog)[https://ropsten.etherscan.io/tx/0x399bb8e811aff081dbb1185208c4797e64db6a3e364aa0494897721aceeebbf9#eventlog]
+For example, using Etherscan you can see the data by going to [https://ropsten.etherscan.io/tx/0x399bb8e811aff081dbb1185208c4797e64db6a3e364aa0494897721aceeebbf9#eventlog](https://ropsten.etherscan.io/tx/0x399bb8e811aff081dbb1185208c4797e64db6a3e364aa0494897721aceeebbf9#eventlog)
 
 [[images/etherscan_event_text_example.png]]
 
