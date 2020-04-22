@@ -3,7 +3,7 @@ If you followed our [Simple Transaction Guide](https://github.com/factchain-comm
 
 There are more likely cases where that use case is too rigid. Take, for example, you have a NDA agreement on a PDF, and you want to have a shared record [digitally] signed between both parties.
 * You will want to control when notifications are sent to the customer's FactChain Pen to sign.
-* You will want a record of each digital signature, and a record of the composite transaction for both your receipt.
+* You will want a record of each digital signature.
 * you will want more than one signer.
 * you will also want to manage your own e-signing.
 * etc
